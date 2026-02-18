@@ -1,0 +1,5 @@
+{
+  "name": "LOAN TRACER",
+  "description": "A high-performance Android-style loan tracking application for managing borrower payments with precise installment scheduling.",
+  "requestFramePermissions": []
+}
